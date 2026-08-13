@@ -1,0 +1,6 @@
+{
+  "name": "Google Gear Drop",
+  "description": "The official Google Merchandise Store campaign redesign featuring the latest Google gear, apparel, accessories, bags, drinkware, gifts, and smart product discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
